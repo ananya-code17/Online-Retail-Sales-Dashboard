@@ -33,9 +33,8 @@ This project uses a combination of tools and languages that may include:
 
 ## 📊 How to Use the Dashboard *(Local Setup)*
 ### 1. **Clone the Repository**
-
-```bash
 git clone https://github.com/ananya-code17/Online-Retail-Sales-Dashboard.git
+
 2. Open the Project Files
 Using Power BI:
 
