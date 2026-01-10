@@ -32,8 +32,10 @@ This project uses a combination of tools and languages that may include:
 - **Git & GitHub** — version control and hosting
 
 ## 📊 How to Use the Dashboard *(Local Setup)*
-### 1. **Clone the Repository**
+### 
+1. **Clone the Repository**
 git clone https://github.com/ananya-code17/Online-Retail-Sales-Dashboard.git
+
 
 2. Open the Project Files
 Using Power BI:
@@ -47,6 +49,7 @@ If using Python notebooks:
 Install libraries like pandas, matplotlib, or seaborn
 
 Run the notebooks from a Jupyter environment
+
 
 3. Understand the Data
 The dataset typically contains:
@@ -69,6 +72,7 @@ Country — customer location
 
 This is similar to common retail datasets used for dashboards. 
 UCI Machine Learning Repository
+
 
 4. View Visual Insights
 Use slicers/filters to interact with:
